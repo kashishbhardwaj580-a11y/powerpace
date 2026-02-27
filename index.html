@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Powerpace — Defy Gravity</title>
+  <meta name="description" content="Powerpace – futuristic sneakers built for Gen Z creators, athletes, and trendsetters. Defy gravity. Own the future." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Icons via CDN (lightweight) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body class="loading">
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="logo">POWERPACE</a>
+
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#featured">Drops</a></li>
+      <li><a href="#featured">Shop</a></li>
+      <li><a href="#tech">About</a></li>
+      <li><a href="#footer">Contact</a></li>
+    </ul>
+
+    <div class="cart-badge" id="cartBadge">
+      <i class="fa-solid fa-bag-shopping"></i>
+      <span class="count" id="cartCount">0</span>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#hero">Home</a>
+    <a href="#featured">Drops</a>
+    <a href="#featured">Shop</a>
+    <a href="#tech">About</a>
+    <a href="#footer">Contact</a>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-content" id="heroContent">
+      <div class="hero-text reveal">
+        <h1>DEFY<br>GRAVITY.</h1>
+        <p>Power your pace. Own the future.</p>
+        <button class="cta" onclick="ripple(event)">Shop The Drop <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+      <div class="hero-shoe reveal">
+        <img src="images/hero_shoe.png" alt="Powerpace floating sneaker" id="heroShoe" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED COLLECTION ========== -->
+  <section class="featured" id="featured">
+    <div class="section-title reveal">
+      <h2>Featured Drops</h2>
+      <p>Next-level kicks for the bold and restless.</p>
+    </div>
+
+    <div class="shoes-grid">
+      <!-- Card 1 -->
+      <div class="shoe-card reveal">
+        <img src="images/shoe_1.png" alt="Aero Runner" />
+        <h3>Aero Runner</h3>
+        <span class="price">$189</span>
+        <button class="add-btn" onclick="addToCart(event)">Add to Cart</button>
+      </div>
+      <!-- Card 2 -->
+      <div class="shoe-card reveal">
+        <img src="images/shoe_2.png" alt="Flux X" />
+        <h3>Flux X</h3>
+        <span class="price">$219</span>
+        <button class="add-btn" onclick="addToCart(event)">Add to Cart</button>
+      </div>
+      <!-- Card 3 -->
+      <div class="shoe-card reveal">
+        <img src="images/shoe_3.png" alt="Phantom Rise" />
+        <h3>Phantom Rise</h3>
+        <span class="price">$199</span>
+        <button class="add-btn" onclick="addToCart(event)">Add to Cart</button>
+      </div>
+      <!-- Card 4 -->
+      <div class="shoe-card reveal">
+        <img src="images/shoe_4.png" alt="Orbit Pro" />
+        <h3>Orbit Pro</h3>
+        <span class="price">$249</span>
+        <button class="add-btn" onclick="addToCart(event)">Add to Cart</button>
+      </div>
+      <!-- Card 5 — reuse image with colour tint via CSS -->
+      <div class="shoe-card reveal">
+        <img src="images/hero_shoe.png" alt="Zero-G Elite" style="filter:hue-rotate(30deg) drop-shadow(0 4px 20px rgba(14,165,255,.2));" />
+        <h3>Zero-G Elite</h3>
+        <span class="price">$279</span>
+        <button class="add-btn" onclick="addToCart(event)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ANTI-GRAVITY TECH ========== -->
+  <section class="tech" id="tech">
+    <div class="section-title reveal">
+      <h2>Anti-Gravity Tech</h2>
+      <p>Engineered for those who refuse to stay grounded.</p>
+    </div>
+
+    <div class="tech-grid" id="techGrid">
+      <div class="tech-card reveal">
+        <span class="tech-icon">🪶</span>
+        <h3>Ultra Light Foam</h3>
+        <p>Featherweight responsive cushioning that keeps you fast and free.</p>
+      </div>
+      <div class="tech-card reveal">
+        <span class="tech-icon">🔒</span>
+        <h3>Shock Lock Cushion</h3>
+        <p>Impact absorption that locks energy on landing and releases it on push-off.</p>
+      </div>
+      <div class="tech-card reveal">
+        <span class="tech-icon">⚡</span>
+        <h3>Energy Return Sole</h3>
+        <p>Spring-loaded plate returns 85% of strike energy for explosive takeoffs.</p>
+      </div>
+      <div class="tech-card reveal">
+        <span class="tech-icon">🛞</span>
+        <h3>Street-Ready Grip</h3>
+        <p>Multi-terrain rubber compound built for asphalt, courts, and beyond.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-title reveal">
+      <h2>The Hype Is Real</h2>
+      <p>What the community is saying.</p>
+    </div>
+
+    <div class="carousel-wrapper reveal">
+      <div class="carousel-track" id="carouselTrack">
+        <!-- Slide 1 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Walked into the gym and everyone asked what I was wearing. Powerpace hits different."</blockquote>
+          <span class="author">— Jaylen M.</span>
+        </div>
+        <!-- Slide 2 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Lightest shoe I've ever owned. Feels like I'm floating — literally anti-gravity."</blockquote>
+          <span class="author">— Priya S.</span>
+        </div>
+        <!-- Slide 3 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"The design is insane. I skate, hoop, and flex in these. They do it all."</blockquote>
+          <span class="author">— Carlos R.</span>
+        </div>
+        <!-- Slide 4 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Finally a brand that gets Gen Z energy. Bold, beautiful, and built to last."</blockquote>
+          <span class="author">— Aisha K.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-controls">
+      <button class="carousel-btn" id="prevBtn" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="carousel-btn" id="nextBtn" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+    <div class="carousel-dots" id="carouselDots"></div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">POWERPACE</div>
+        <p>Built for creators, athletes, and trendsetters who refuse to stay grounded.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#featured">Drops</a></li>
+          <li><a href="#tech">Tech</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Powerpace. All Rights Reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
